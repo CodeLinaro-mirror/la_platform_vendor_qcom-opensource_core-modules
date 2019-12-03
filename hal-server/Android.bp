@@ -1,0 +1,20 @@
+
+
+cc_binary {
+    name: "hal-server",
+    init_rc: ["hal-server.rc"],
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: ["hal-server.cpp"],
+
+    shared_libs: [
+        "libhidlbase",
+        "libhwbinder",
+        "libhidltransport",
+        "liblog",
+        "libutils",
+        "libhardware",
+        "libbinder",
+    ],
+
+}
